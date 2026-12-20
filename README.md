@@ -1,4 +1,4 @@
-# Waste-to-wealth-river-cleaning-machine# Waste to Wealth – River Cleaning Machine
+# Waste to Wealth – River Cleaning Machine
 
 ## Project Overview
 Waste to Wealth is a proposed environmental sustainability project that aims to reduce water pollution by collecting floating waste from rivers and other water bodies.
